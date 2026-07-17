@@ -39,11 +39,9 @@ Raw transactional e-commerce data, including order details, customer demographic
 4. Combined scores into `fm_score` and `rfm_score_sum`, then mapped combinations to 11 business-friendly segments.
 5. Used a parameterized Analysis Date so recency recalculates dynamically instead of being hardcoded.
 
-Full formulas and the segment lookup matrix are documented in [`methodology/rfm_methodology.md`](methodology/rfm_methodology.md).
-
 ## Dashboard Overview
 
-![Dashboard](./images/dashboard_preview.png)
+![Dashboard](dashboard/images/dashboard_preview.png)
 
 - **KPI summary** — Total Spend, AOV, Total Customers, Avg Customer Value, Total Orders
 - **RFM Score cards** — aggregate F/M/R score to gauge overall customer health at a glance
